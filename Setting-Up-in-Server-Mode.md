@@ -14,7 +14,9 @@ pavlok.init("clientId",
 
 Afterwards, you can setup a route on your Express app to perform the Pavlok authorization. You'll be redirected to `successUrl` or `errorUrl` depending on whether the authorization works. This routing is done as follows:
 ```
-app.get("/auth", function(req, res){ //
+app.get("/auth", function(req, res){
 	pavlok.auth(req, res);
 });
 ```
+
+You're now ready to send stimuli!
