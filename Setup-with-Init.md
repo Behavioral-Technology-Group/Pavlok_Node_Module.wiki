@@ -1,4 +1,4 @@
-The `init` function's options bundle accepts several parameters that may be useful, but that you shouldn't usually need to use. Its various options are documented here:
+The `init` function's first two parameters are your client ID and client secret. Its third parameter is an option bundle. The various fields in the bundle are documented here:
 
 ### Shared between local/server modes
 
