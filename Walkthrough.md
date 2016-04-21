@@ -11,4 +11,4 @@ Next, download the Pavlok module (`npm install --save pavlok-beta-api-login`).
 
 Create a .js file (e.g. `index.js`), and require Pavlok (`var pavlok = require('pavlok-beta-api-login');`).
 
-Setup either as a local module or server module, substituting in your client ID and secret (see the Local/Server pages in the wiki). Once init(...) returns, you're ready to start sending stimuli.
+Now follow the directions in the setup in local/server mode pages.
