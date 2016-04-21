@@ -11,4 +11,4 @@ Next, download the Pavlok module (`npm install --save pavlok-beta-api-login`).
 
 Create a .js file (e.g. `index.js`), and require Pavlok (`var pavlok = require('pavlok-beta-api-login');`).
 
-Now follow the directions in the setup in local/server mode pages.
+Now follow the sample directions in the setup in local/server mode pages, or look at what can be done with [init](https://github.com/Behavioral-Technology-Group/Pavlok_Node_Module/wiki/Setup-with-Init).
