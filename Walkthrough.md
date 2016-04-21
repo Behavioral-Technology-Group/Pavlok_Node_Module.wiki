@@ -7,7 +7,7 @@ The next step is to go [here](http://pavlok-mvp.herokuapp.com/oauth/applications
 
 After setting this up, you'll need to create a Node module (`npm init` from your terminal/command line). 
 
-Next, download the Pavlok module ('npm install --save pavlok-beta-api-login'). 
+Next, download the Pavlok module (`npm install --save pavlok-beta-api-login`). 
 
 Create a .js file (e.g. `index.js`), and require Pavlok (`var pavlok = require('pavlok-beta-api-login');`).
 
