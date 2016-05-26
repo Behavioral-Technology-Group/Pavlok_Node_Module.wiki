@@ -19,4 +19,4 @@ Beeping is achieved with `pavlok.beep(opts);`.
 
 Vibrating is done with `pavlok.vibrate(opts);`. 
 
-Patterns are done with `pavlok.pattern(opts);`, with the special fields `pattern` and count in opts. `pattern` should be an array of strings (`beep`, `vibrate`, and `zap`) representing the pattern you wish to send. `count` is the number of times the pattern should be repeated.
+Patterns are done with `pavlok.pattern(opts);`, with the special fields `pattern` and `count` in opts. `pattern` should be an array of strings (`beep`, `vibrate`, and `zap`) representing the pattern you wish to send. `count` is the number of times the pattern should be repeated.
